@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DBElectrical | Dewald Buitendach Electrical</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Poppins;
+background:#050505;
+color:#eee;
+}
+
+header{
+background:#000;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid #ffc400;
+}
+
+.logo img{
+height:60px;
+}
+
+nav a{
+color:#eee;
+margin-left:25px;
+text-decoration:none;
+}
+
+.hero{
+height:650px;
+background:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),
+url('https://images.unsplash.com/photo-1509395176047-4a66953fd231') center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-family:Orbitron;
+font-size:60px;
+color:#ffc400;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+margin-top:10px;
+}
+
+.hero-buttons{
+margin-top:30px;
+}
+
+.btn{
+padding:15px 30px;
+margin:8px;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.btn-primary{
+background:#ffc400;
+border:none;
+}
+
+.btn-outline{
+background:transparent;
+color:#ffc400;
+border:2px solid #ffc400;
+}
+
+.section{
+padding:90px 10%;
+}
+
+.section-title{
+font-family:Orbitron;
+text-align:center;
+font-size:38px;
+margin-bottom:60px;
+color:#ffc400;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111;
+padding:28px;
+border-radius:10px;
+border:1px solid #333;
+}
+
+.card h3{
+color:#ffc400;
+margin-bottom:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:230px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.quote-form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+}
+
+.quote-form input,
+.quote-form textarea,
+.quote-form select{
+padding:14px;
+margin-bottom:15px;
+border:1px solid #444;
+background:#0e0e0e;
+color:white;
+border-radius:6px;
+}
+
+.quote-form button{
+padding:16px;
+border:none;
+background:#ffc400;
+color:black;
+font-weight:bold;
+}
+
+.contact{
+background:#000;
+text-align:center;
+padding:80px 20px;
+border-top:2px solid #ffc400;
+}
+
+.map{
+width:100%;
+height:350px;
+border:0;
+margin-top:30px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:18px 24px;
+border-radius:50px;
+text-decoration:none;
+}
+
+.callbtn{
+position:fixed;
+bottom:90px;
+right:25px;
+background:#ffc400;
+color:black;
+padding:15px 22px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:#000;
+color:#777;
+text-align:center;
+padding:20px;
+border-top:1px solid #333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo.png">
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#quote">Quote</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Professional Residential Electrician</h1>
+
+<p>
+Solar Installations • Fault Finding • COC Certificates • DB Board Upgrades • Electric Fence Installation
+</p>
+
+<p style="margin-top:15px">
+Serving Pretoria • Centurion • Midrand • Johannesburg
+</p>
+
+<div class="hero-buttons">
+
+<button class="btn btn-primary" onclick="document.getElementById('quote').scrollIntoView()">
+Request Quote
+</button>
+
+<a href="tel:0820426336">
+<button class="btn btn-outline">
+Call 082 042 6336
+</button>
+</a>
+
+</div>
+
+</section>
+
+<section style="
+background:#ffc400;
+color:black;
+text-align:center;
+padding:40px 20px;
+font-size:22px;
+font-weight:bold;
+">
+
+Need an Electrician Fast?
+
+<br><br>
+
+<a href="tel:0820426336"
+style="
+background:black;
+color:#ffc400;
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+font-size:20px;
+font-weight:bold;
+">
+
+📞 Call 082 042 6336
+
+</a>
+
+</section>
+
+<section class="section" id="services">
+
+<h2 class="section-title">Residential Electrical Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Solar Installations</h3>
+<p>Complete solar systems including panels, inverters and batteries.</p>
+</div>
+
+<div class="card">
+<h3>Fault Finding</h3>
+<p>Fast electrical troubleshooting for tripping power and wiring faults.</p>
+</div>
+
+<div class="card">
+<h3>DB Board Upgrades</h3>
+<p>Upgrade distribution boards for safety and compliance.</p>
+</div>
+
+<div class="card">
+<h3>Electric Fence</h3>
+<p>Electric fence installation and repairs.</p>
+</div>
+
+<div class="card">
+<h3>Plug Points & Lighting</h3>
+<p>Install extra plugs and lighting.</p>
+</div>
+
+<div class="card">
+<h3>COC Certificates</h3>
+<p>Electrical Certificate of Compliance inspections.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Solar Savings Calculator</h2>
+
+<p style="text-align:center;margin-bottom:30px;">
+Enter your monthly electricity bill to estimate your solar system and savings.
+</p>
+
+<div style="max-width:500px;margin:auto;text-align:center;">
+
+<input id="bill" type="number" placeholder="Monthly electricity bill (R)" style="width:100%;padding:15px;margin-bottom:15px;background:#111;color:white;border:1px solid #444;border-radius:6px;">
+
+<button onclick="calculateSolar()" style="padding:15px 30px;background:#ffc400;border:none;border-radius:6px;font-weight:bold;cursor:pointer;">
+Calculate Solar Savings
+</button>
+
+<div id="result" style="margin-top:25px;color:#ffc400;font-size:18px;"></div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Solar Brands We Install</h2>
+<section class="section">
+
+<h2 class="section-title">Popular Solar Packages</h2>
+
+<div class="services">
+
+<div class="card">
+
+<h3>5kW Home Solar System</h3>
+
+<p>
+✔ 5kW Hybrid Inverter<br>
+✔ 5kWh Lithium Battery<br>
+✔ 8–10 Solar Panels<br>
+✔ Basic Backup Power
+</p>
+
+<h2 style="color:#ffc400">From R95 000</h2>
+
+<a href="https://wa.me/27820426336?text=Hi%20I%20want%20a%20quote%20for%205kW%20solar"
+style="display:inline-block;margin-top:15px;padding:10px 20px;background:#ffc400;color:black;text-decoration:none;border-radius:6px;">
+Get Quote
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>8kW Solar System</h3>
+
+<p>
+✔ 8kW Hybrid Inverter<br>
+✔ 10kWh Lithium Battery<br>
+✔ 12–16 Solar Panels<br>
+✔ Full House Backup
+</p>
+
+<h2 style="color:#ffc400">From R145 000</h2>
+
+<a href="https://wa.me/27820426336?text=Hi%20I%20want%20a%20quote%20for%208kW%20solar"
+style="display:inline-block;margin-top:15px;padding:10px 20px;background:#ffc400;color:black;text-decoration:none;border-radius:6px;">
+Get Quote
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>12kW Solar System</h3>
+
+<p>
+✔ 12kW Hybrid Inverter<br>
+✔ 15kWh Lithium Battery<br>
+✔ 18–24 Solar Panels<br>
+✔ Large Home / Business
+</p>
+
+<h2 style="color:#ffc400">From R220 000</h2>
+
+<a href="https://wa.me/27820426336?text=Hi%20I%20want%20a%20quote%20for%2012kW%20solar"
+style="display:inline-block;margin-top:15px;padding:10px 20px;background:#ffc400;color:black;text-decoration:none;border-radius:6px;">
+Get Quote
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<div style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:40px;
+text-align:center;
+align-items:center;
+">
+
+<img src="sunsynk.png" height="50">
+<img src="deye.png" height="50">
+<img src="victron.png" height="50">
+<img src="growatt.png" height="50">
+<img src="jasolar.png" height="50">
+<img src="canadian.png" height="50">
+
+</div>
+
+</section>
+
+<section class="section" id="projects">
+
+<h2 class="section-title">Recent Electrical Work</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc">
+<img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4">
+<img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+
+</div>
+
+</section>
+
+<section class="section" id="quote">
+
+<h2 class="section-title">Request a Quote</h2>
+
+<form class="quote-form">
+
+<input type="text" placeholder="Full Name" required>
+<input type="tel" placeholder="Phone Number" required>
+
+<select>
+<option>Select Service</option>
+<option>Solar Installation</option>
+<option>Fault Finding</option>
+<option>COC Certificate</option>
+<option>Electric Fence</option>
+<option>DB Board Upgrade</option>
+</select>
+
+<textarea placeholder="Describe the work needed"></textarea>
+
+<button type="submit">Send Quote Request</button>
+
+</form>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2 style="color:#ffc400">Contact DBElectrical</h2>
+
+<p>Dewald Buitendach Electrical</p>
+<p>Phone: 082 042 6336</p>
+<p>Serving Gauteng</p>
+
+<iframe class="map" src="https://maps.google.com/maps?q=Gauteng%20South%20Africa&t=&z=8&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</section>
+
+<a class="callbtn" href="tel:0820426336">Call Now</a>
+
+<a class="whatsapp"
+href="https://wa.me/27820426336?text=Hello%20DBElectrical%20I%20would%20like%20a%20quote">
+WhatsApp
+</a>
+
+<footer>
+
+© 2026 DBElectrical | Dewald Buitendach Electrical
+
+</footer>
+
+<script>
+
+function calculateSolar(){
+
+let bill = document.getElementById("bill").value;
+
+if(bill <= 0){ return; }
+
+let systemSize = (bill / 1200) * 5;
+systemSize = systemSize.toFixed(1);
+
+let savings = (bill * 0.8).toFixed(0);
+let price = (systemSize * 22000).toFixed(0);
+
+document.getElementById("result").innerHTML =
+"Estimated Solar System Size: <b>" + systemSize + " kW</b><br><br>" +
+"Estimated Monthly Savings: <b>R" + savings + "</b><br><br>" +
+"Estimated System Price: <b>R" + price + "</b>";
+
+}
+
+</script>
+
+</body>
+</html>
